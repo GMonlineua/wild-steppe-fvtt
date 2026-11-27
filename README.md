@@ -19,7 +19,7 @@
 
 ## Права
 
-- Це форк [системи для Wild Sea](https://gitlab.com/pacosgrove1/wildsea-foundry) від [Paul C](https://gitlab.com/pacosgrove1)
+- Це форк [системи для Wild Sea](https://gitlab.com/maxschreifels32/wildsea-foundry) від [Max Schreifels](https://gitlab.com/maxschreifels32)
 - Створена на основі «Дикого Поля» від Святослава Демченко, Євгена Мокеєва та Олексія Марченко
 - Автор: [Vlad Dracula](https://bsky.app/profile/gmonline-ua.bsky.social) (GMonline-ua)
 - Використано шрифт UAFMemoryVFVF від Dmytro Rastvortsev
