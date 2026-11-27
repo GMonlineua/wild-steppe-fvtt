@@ -1,13 +1,53 @@
-COPYRIGHT
+# COPYRIGHT & LICENSING
 
-The Wildsteppe: RPG is copyright (c) 2022 Felix Isaacs. All rights reserved.
+## Foundry VTT System ("Дике Поле" / Wild Field)
+Copyright (c) 2026 Vlad Dracula (GMonline-ua)
 
-This project includes icons from Game-Icons.net, licensed under CC-BY 3.0,
-and fonts from Google Fonts, licensed under the SIL Open Fonts License.
+This Foundry VTT system is a fork of the *Wildsea* system originally created by Paul Cosgrove and maintained by Max Schreifels, combined with code derived from the *Blades in the Dark* Foundry VTT system.
 
-All source code (javascript, hbs, less) is licenced under the MIT License.
+All source code of this combined system is licensed under the **GNU General Public License v3.0** (full text below), while retaining the original MIT License notice for the upstream *Wildsea* codebase.
 
-        GNU GENERAL PUBLIC LICENSE
+---
+
+## Game Systems & Content Attributions
+
+* **Дике Поле (Wild Field):** Based on the tabletop roleplaying game *«Дике Поле»* created by Святослав Демченко (Sviatoslav Demchenko), Євген Мокеєв (Yevhen Mokeiev), and Олексій Марченко (Oleksii Marchenko).
+* **Wild Words Engine:** This work is Told by Wild Words (found at <http://www.wildwords-srd.com/>). The Wild Words Engine is a product of Felix Isaacs, Quillhound Studios, and Mythworks, and licensed for use under the Creative Commons Attribution 4.0 Unported License (<http://creativecommons.org/licenses/by/4.0/>).
+
+---
+
+## Third-Party Assets
+
+* **Fonts:** Includes the *UAFMemoryVFVF* font by Dmytro Rastvortsev (licensed under the SIL Open Font License 1.1).
+
+---
+
+## Upstream MIT License Notice (Wildsea Foundry System)
+
+Copyright (c) 2024 Paul Cosgrove
+Copyright (c) Max Schreifels
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+                    GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
@@ -91,7 +131,7 @@ License.  Each licensee is addressed as "you".  "Licensees" and
 "recipients" may be individuals or organizations.
 
   To "modify" a work means to copy from or adapt all or part of the work
-in a fashion requiring copyright permission, other than the making of an
+in a fashion requiring copyright permission, other than the making of
 exact copy.  The resulting work is called a "modified version" of the
 earlier work or a work "based on" the earlier work.
 
@@ -628,57 +668,3 @@ Program, unless a warranty or assumption of liability accompanies a
 copy of the Program in return for a fee.
 
                      END OF TERMS AND CONDITIONS
-
-            How to Apply These Terms to Your New Programs
-
-  If you develop a new program, and you want it to be of the greatest
-possible use to the public, the best way to achieve this is to make it
-free software which everyone can redistribute and change under these terms.
-
-  To do so, attach the following notices to the program.  It is safest
-to attach them to the start of each source file to most effectively
-state the exclusion of warranty; and each file should have at least
-the "copyright" line and a pointer to where the full notice is found.
-
-    <one line to give the program's name and a brief idea of what it does.>
-    Copyright (C) <year>  <name of author>
-
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU General Public License as published by
-    the Free Software Foundation, either version 3 of the License, or
-    (at your option) any later version.
-
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
-
-    You should have received a copy of the GNU General Public License
-    along with this program.  If not, see <https://www.gnu.org/licenses/>.
-
-Also add information on how to contact you by electronic and paper mail.
-
-  If the program does terminal interaction, make it output a short
-notice like this when it starts in an interactive mode:
-
-    <program>  Copyright (C) <year>  <name of author>
-    This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
-    This is free software, and you are welcome to redistribute it
-    under certain conditions; type `show c' for details.
-
-The hypothetical commands `show w' and `show c' should show the appropriate
-parts of the General Public License.  Of course, your program's commands
-might be different; for a GUI interface, you would use an "about box".
-
-  You should also get your employer (if you work as a programmer) or school,
-if any, to sign a "copyright disclaimer" for the program, if necessary.
-For more information on this, and how to apply and follow the GNU GPL, see
-<https://www.gnu.org/licenses/>.
-
-  The GNU General Public License does not permit incorporating your program
-into proprietary programs.  If your program is a subroutine library, you
-may consider it more useful to permit linking proprietary applications with
-the library.  If this is what you want to do, use the GNU Lesser General
-Public License instead of this License.  But first, please read
-<https://www.gnu.org/licenses/why-not-lgpl.html>.
-
