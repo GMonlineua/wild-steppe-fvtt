@@ -19,16 +19,17 @@
 
 ## Права
 
-- Це форк [системи для Wild Sea](https://gitlab.com/pacosgrove1/wildsteppe-foundry) від [Paul C](https://gitlab.com/pacosgrove1)
+- Це форк [системи для Wild Sea](https://gitlab.com/pacosgrove1/wildsea-foundry) від [Paul C](https://gitlab.com/pacosgrove1)
 - Створена на основі «Дикого Поля» від Святослава Демченко, Євгена Мокеєва та Олексія Марченко
 - Автор: [Vlad Dracula](https://bsky.app/profile/gmonline-ua.bsky.social) (GMonline-ua)
 - Використано шрифт UAFMemoryVFVF від Dmytro Rastvortsev
+- This work is Told by Wild Words (found at http://www.wildwords-srd.com/), The Wild Words Engine is a product of Felix Isaacs, Quillhound Studios, and Mythworks, and licensed for use under the Creative Commons Attribution 4.0 unported license (http://creativecommons.org/licenses/by/4.0/).
 
 [Foundry Shield]: https://img.shields.io/badge/Foundry-14-informational?style=flat-square
 [Foundry URL]: https://foundryvtt.com
 
 [Version]: https://img.shields.io/badge/Version-0.6-orange?style=flat-square
-[Version URL]: https://github.com/GMonlineua/blades-in-the-dark-fvtt
+[Version URL]: https://github.com/GMonlineua/wild-steppe-fvtt
 
 [GNU License]: https://img.shields.io/badge/License-GNU-green?style=flat-square
-[GNU URL]: https://github.com/GMonlineua/blades-in-the-dark-fvtt/blob/main/LICENSE.md
+[GNU URL]: https://github.com/GMonlineua/wild-steppe-fvtt/blob/main/LICENSE
