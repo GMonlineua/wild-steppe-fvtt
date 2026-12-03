@@ -3,7 +3,6 @@ export default class WildsteppeTrack {
     this.id = data.id
     this.label = data.label
     this.value = data.value
-    this.burn = data.burn
     this.visibility = data.visibility
     this.slotGroups = data.groups
       .split(/[,\|]/)
@@ -17,13 +16,7 @@ export default class WildsteppeTrack {
       if (group === 0) continue
       const groupSlots = []
       for (let i = 0; i < group; i++) {
-        groupSlots.push(
-          index < this.burn
-            ? this.burnedSlot()
-            : index < this.value
-            ? this.markedSlot()
-            : this.emptySlot(),
-        )
+        index < this.value ? this.markedSlot() : this.emptySlot(),
         index += 1
       }
       slots.push(groupSlots.join(''))
@@ -37,10 +30,6 @@ export default class WildsteppeTrack {
 
   markedSlot() {
     return `<span class="slot marked"></span>`
-  }
-
-  burnedSlot() {
-    return `<span class="slot burned"></span>`
   }
 
   breaker() {

@@ -1,4 +1,4 @@
-import { WILDSTEPPE, registerSystemSettings } from './config.js'
+import { WILDSTEPPE } from './config.js'
 import {
   loadHandlebarsHelpers,
   loadHandlebarsPartials,
@@ -16,8 +16,6 @@ import * as WildsteppeTracks from './applications/tracks/index.js'
 
 Hooks.once('init', () => {
   console.log('wildsteppe | Initializing')
-
-  registerSystemSettings()
 
   CONFIG.wildsteppe = WILDSTEPPE
   CONFIG.ActiveEffect.legacyTransferral = false

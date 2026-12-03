@@ -1,8 +1,8 @@
 {{#if (gt max 0)}}
-<a {{#if @root.showBurnTooltip}}data-tooltip="{{localize 'wildsteppe.track_update'}}"{{/if}}>
+<a>
   <ul class="track {{cssClass}}" data-item-id="{{id}}" data-item-type="{{type}}">
     {{#times max}}
-      {{{trackCell @index ../value ../burn}}}
+      {{{trackCell @index ../value}}}
     {{/times}}
   </ul>
 </a>

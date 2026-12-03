@@ -30,8 +30,6 @@ export const listToRows = (array, columns) => {
 export const clamp = (value, max, min = 0) =>
   Math.min(max, Math.max(min, value))
 
-export const clickModifiers = (event) => event.shiftKey || event.ctrlKey
-
 export const makeSortable = (list, selector, onMove) => {
   const items = () => [...list.querySelectorAll(`:scope > ${selector}`)]
   let dragged = null

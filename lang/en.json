@@ -52,10 +52,9 @@
     "team": "Згуртованість",
     "aspects": "Аспекти",
     "temporaryAspects": "Тимчасові аспекти",
-    "projects": "Проекти",
+    "projects": "Проєкти",
     "track": "Трек",
     "track_tooltip": "Додати Трек",
-    "track_update": "Click: Оновити Мітки, Shift/Ctrl Click: Оновити Згоряння",
     "newAspectName": "Новий Аспект",
     "newAspectDetails": "<p>Опис Аспекту.</p>",
     "newTemporaryAspectName": "Новий Тимчасовий аспект",
@@ -116,10 +115,6 @@
     }
   },
   "SETTINGS": {
-    "showBurnTooltip": {
-      "label": "Підказка Згоряння",
-      "hint": "Показувати підказку про Трек Згоряння при наведенні."
-    },
     "trackPosition": {
       "label": "Позиція Треку",
       "hint": "Де відображати панель Треку. Потребує оновлення сторінки.",

@@ -1,6 +1,6 @@
 import { WILDSTEPPE } from '../config.js'
 import { renderDialog } from '../dialog.js'
-import { clamp, clickModifiers, enrich } from '../helpers.js'
+import { clamp, enrich } from '../helpers.js'
 import WildsteppeActorSheet from './actor.js'
 import * as Dice from '../dice.js'
 
@@ -65,7 +65,7 @@ export default class WildsteppeShipSheet extends WildsteppeActorSheet {
 
     switch (itemType) {
       case 'rating':
-        await this.adjustRating(itemId, change, clickModifiers(event))
+        await this.adjustRating(itemId, change)
         break
       case 'counter':
         await this.adjustCounter(itemId, change)
@@ -75,34 +75,11 @@ export default class WildsteppeShipSheet extends WildsteppeActorSheet {
     }
   }
 
-  async adjustRating(rating, change = 1, isBurn) {
-    const ratingMax = this.actor.system.ratings[rating]?.max || 6
-    const marks = this.actor.system.ratings[rating]?.value
-    const burns = this.actor.system.ratings[rating]?.burn
-
-    let update = {
-      system: {
-        ratings: {
-          [rating]: {
-            value: marks,
-            burn: burns,
-          },
-        },
-      },
-    }
-
-    if (isBurn) {
-      const newBurn = clamp(burns + change, ratingMax)
-      update.system.ratings[rating].burn = newBurn
-      if (marks <= burns) {
-        update.system.ratings[rating].value = newBurn
-      }
-    } else {
-      const newValue = clamp(marks + change, ratingMax, burns)
-      update.system.ratings[rating].value = newValue
-    }
-
-    this.actor.update({ ...update })
+  async adjustRating(rating, change = 1) {
+    const { value, max } = this.actor.system.ratings[rating]
+    this.actor.update({
+      [`system.ratings.${rating}.value`]: clamp(value + change, max),
+    })
   }
 
   async addItem(event) {
@@ -186,8 +163,7 @@ export default class WildsteppeShipSheet extends WildsteppeActorSheet {
 
     const ratings = {}
     for (const rating of WILDSTEPPE.shipRatings) {
-      const shipRating = this.actor.system.ratings[rating];
-      ratings[rating] = shipRating.value - shipRating.burn;
+      ratings[rating] = this.actor.system.ratings[rating].value
     }
 
     const advantageOptions = Object.fromEntries(
@@ -209,11 +185,9 @@ export default class WildsteppeShipSheet extends WildsteppeActorSheet {
 
     const { rating, advantageDice, cut } = data
 
-    const ratingDice = this.actor.system.ratings[rating]
-
     const dicePool = {
       rating: rolling,
-      ratingDice: ratingDice.value - ratingDice.burn,
+      ratingDice: this.actor.system.ratings[rating]?.value || 0,
       advantageDice,
       cut,
     }

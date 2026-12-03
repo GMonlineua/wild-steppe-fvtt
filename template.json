@@ -48,22 +48,18 @@
       "ratings": {
         "armour": {
           "value": 0,
-          "burn": 0,
           "max": 4
         },
         "speed": {
           "value": 0,
-          "burn": 0,
           "max": 4
         },
         "resources": {
           "value": 0,
-          "burn": 0,
           "max": 4
         },
         "team": {
           "value": 0,
-          "burn": 0,
           "max": 4
         }
       },
@@ -95,8 +91,7 @@
       },
       "hasTrack": {
         "track": {
-          "value": 0,
-          "burn": 0
+          "value": 0
         }
       }
     },

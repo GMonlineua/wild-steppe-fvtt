@@ -45,9 +45,8 @@ export const loadHandlebarsHelpers = () => {
     return array[key]
   })
   Handlebars.registerHelper('join', (array, glue) => array.join(glue))
-  // Returns a track cell which is either marked, burned, or empty based on the information provided.
-  Handlebars.registerHelper('trackCell', (index, value, burn) => {
-    const css_class = index <= burn ? 'burned' : index <= value ? 'checked' : ''
+  Handlebars.registerHelper('trackCell', (index, value) => {
+    const css_class = index <= value ? 'checked' : ''
     return `<li class="box ${css_class}"><span class="dot" data-index="${index}"></span></li>`
   })
   Handlebars.registerHelper('selectOptGroup', (values, options) => {

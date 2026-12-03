@@ -45,7 +45,6 @@ export class WildsteppeTrackDatabase extends Collection {
       id: foundry.utils.randomID(),
       ...data,
       value: 0,
-      burn: 0,
       max,
     }
     tracks[newTrack.id] = newTrack
@@ -63,13 +62,11 @@ export class WildsteppeTrackDatabase extends Collection {
     const max = data.groups.split(/[,\|]/).reduce((total, current) => {
       return total + (parseInt(current) || 0)
     }, 0)
-    const burn = clamp(tracks[id].burn, max)
     const value = clamp(tracks[id].value, max)
 
     tracks[id] = {
       ...tracks[id],
       ...data,
-      burn,
       value,
       max,
     }
@@ -93,14 +90,9 @@ export class WildsteppeTrackDatabase extends Collection {
     game.settings.set('wildsteppe', 'activeTracks', tracks)
   }
 
-  markTrack(id, burn = false, amount = 1) {
+  markTrack(id, amount = 1) {
     const tracks = this.getTrackData()
-    if (burn) {
-      tracks[id].burn = clamp(tracks[id].burn + amount, tracks[id].max)
-    } else {
-      tracks[id].value += amount
-    }
-    tracks[id].value = clamp(tracks[id].value, tracks[id].max, tracks[id].burn)
+    tracks[id].value = clamp(tracks[id].value + amount, tracks[id].max)
     game.settings.set('wildsteppe', 'activeTracks', tracks)
   }
 

@@ -1,5 +1,5 @@
 import { WILDSTEPPE } from '../config.js'
-import { clamp, clickModifiers, makeSortable } from '../helpers.js'
+import { clamp, makeSortable } from '../helpers.js'
 import { renderDialog } from '../dialog.js'
 import * as Dice from '../dice.js'
 
@@ -7,10 +7,9 @@ export default class WildsteppeActorSheet extends foundry.appv1.sheets.ActorShee
   async getData() {
     const context = super.getData()
     context.config = WILDSTEPPE
-    context.showBurnTooltip = game.settings.get('wildsteppe', 'showBurnTooltip')
     for (const [itemType, max] of Object.entries(WILDSTEPPE.slimTracks)) {
       for (const item of this.actor.system[itemType] ?? []) {
-        item.track ??= { value: 0, burn: 0, max }
+        item.track ??= { value: 0, max }
       }
     }
     return context
@@ -236,15 +235,8 @@ export default class WildsteppeActorSheet extends foundry.appv1.sheets.ActorShee
     const item = items.find((i) => i.id === itemId)
     if (!item?.track) return
 
-      const { value, burn, max } = item.track
-      if (clickModifiers(event)) {
-        item.track.burn = clamp(burn + change, max)
-        if (value <= burn) item.track.value = item.track.burn
-      } else {
-        item.track.value = clamp(value + change, max, burn)
-      }
-
-      this.actor.update({ system: { [itemType]: items } })
+    item.track.value = clamp(item.track.value + change, item.track.max)
+    this.actor.update({ system: { [itemType]: items } })
   }
 
   async sendSlimToChat(itemId, itemType) {
@@ -284,7 +276,7 @@ export default class WildsteppeActorSheet extends foundry.appv1.sheets.ActorShee
     const itemId = target.dataset.itemId
     const item = this.actor.items.get(itemId)
 
-    this.itemTrackUpdate(item, clickModifiers(event))
+    this.itemTrackUpdate(item)
   }
 
   async reduceItemTrack(event) {
@@ -294,36 +286,13 @@ export default class WildsteppeActorSheet extends foundry.appv1.sheets.ActorShee
     const itemId = target.dataset.itemId
     const item = this.actor.items.get(itemId)
 
-    this.itemTrackUpdate(item, clickModifiers(event), -1)
+    this.itemTrackUpdate(item, -1)
   }
 
   //updateValue is positive for add, negative for subtract.
-  async itemTrackUpdate(item, isBurn, updateValue = 1) {
-    const marks = item.system.track.value
-    const burns = item.system.track.burn
-    const max = item.system.track.max
-
-    let update = {
-      system: {
-        track: {
-          value: marks,
-          burn: burns,
-        },
-      },
-    }
-
-    if (isBurn) {
-      const newBurn = clamp(burns + updateValue, max)
-
-      update.system.track.burn = newBurn
-      if (marks <= burns) {
-        update.system.track.value = newBurn
-      }
-    } else {
-      const newValue = clamp(marks + updateValue, max, burns)
-      update.system.track.value = newValue
-    }
-    item.update({ ...update })
+  async itemTrackUpdate(item, change = 1) {
+    const { value, max } = item.system.track
+    item.update({ 'system.track.value': clamp(value + change, max) })
   }
 
   async collapseItem(event) {

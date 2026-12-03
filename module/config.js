@@ -30,14 +30,3 @@ WILDSTEPPE.trackVisibilityOptions = {
   hidden: 'wildsteppe.TRACKS.hidden',
   secret: 'wildsteppe.TRACKS.secret',
 }
-
-export const registerSystemSettings = () => {
-  game.settings.register('wildsteppe', 'showBurnTooltip', {
-    config: true,
-    scope: 'client',
-    name: 'SETTINGS.showBurnTooltip.label',
-    hint: 'SETTINGS.showBurnTooltip.hint',
-    type: Boolean,
-    default: true,
-  })
-}

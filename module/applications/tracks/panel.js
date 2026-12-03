@@ -1,4 +1,4 @@
-import { clickModifiers, makeSortable } from '../../helpers.js'
+import { makeSortable } from '../../helpers.js'
 import WildsteppeTrack from './track.js'
 
 export class WildsteppeTrackPanel extends Application {
@@ -80,10 +80,10 @@ export class WildsteppeTrackPanel extends Application {
 
     switch (action) {
       case 'mark':
-        game.wildsteppe.trackDatabase.markTrack(id, clickModifiers(event))
+        game.wildsteppe.trackDatabase.markTrack(id)
         break
       case 'unmark':
-        game.wildsteppe.trackDatabase.markTrack(id, clickModifiers(event), -1)
+        game.wildsteppe.trackDatabase.markTrack(id, -1)
         break
       case 'delete':
         game.wildsteppe.trackDatabase.deleteTrack(id)
