@@ -7,10 +7,11 @@ export default class WildsteppeActorSheet extends foundry.appv1.sheets.ActorShee
   async getData() {
     const context = super.getData()
     context.config = WILDSTEPPE
-    for (const [itemType, max] of Object.entries(WILDSTEPPE.slimTracks)) {
-      for (const item of this.actor.system[itemType] ?? []) {
-        item.track ??= { value: 0, max }
-      }
+    for (const [itemType, { track }] of Object.entries(WILDSTEPPE.slimLists)) {
+      if (!track) continue
+        for (const item of this.actor.system[itemType] ?? []) {
+          item.track ??= { value: 0, max: track }
+        }
     }
     return context
   }
@@ -122,12 +123,22 @@ export default class WildsteppeActorSheet extends foundry.appv1.sheets.ActorShee
     })
   }
 
+  slimDialogData(itemType, item = {}) {
+    const options = WILDSTEPPE.slimLists[itemType] ?? {}
+    return {
+      ...item,
+      nameLabel: options.nameLabel ?? 'wildsteppe.name',
+      hasDescription: !!options.description,
+    }
+  }
+
   async addSlimItem(itemType, itemSubtype = null) {
     const data = await renderDialog(
       game.i18n.format('wildsteppe.newSlim', {
         type: game.i18n.localize(`wildsteppe.${itemType}`),
       }),
       this.processSlimDialog,
+      this.slimDialogData(itemType),
     )
 
     if (data.cancelled) return
@@ -190,10 +201,7 @@ export default class WildsteppeActorSheet extends foundry.appv1.sheets.ActorShee
           type: game.i18n.localize(`wildsteppe.${itemType}`),
         }),
         this.processSlimDialog,
-        {
-          ...item,
-          hasDescription: WILDSTEPPE.slimWithDescription.includes(itemType),
-        },
+        this.slimDialogData(itemType, item),
       )
 
       if (data.cancelled || !data.text) return

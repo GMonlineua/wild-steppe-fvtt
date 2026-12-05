@@ -23,8 +23,11 @@ WILDSTEPPE.skills = [
   'craft',
   'sense',
 ]
-WILDSTEPPE.slimWithDescription = ['cargo']
-WILDSTEPPE.slimTracks = { relationships: 2 }
+WILDSTEPPE.slimLists = {
+  drives: {},
+  relationships: { nameLabel: 'wildsteppe.personName', track: 2 },
+  cargo: { description: true },
+}
 WILDSTEPPE.trackVisibilityOptions = {
   open: 'wildsteppe.TRACKS.open',
   hidden: 'wildsteppe.TRACKS.hidden',
