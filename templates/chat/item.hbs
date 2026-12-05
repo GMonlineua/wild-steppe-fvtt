@@ -2,7 +2,7 @@
   <h3>
     {{name}}
     {{#if system.type}}
-      <small class="text-light">{{system.type}}</small>
+      <small class="text-light">{{localize (concat "wildsteppe." system.type)}}</small>
     {{/if}}
   </h3>
   {{#if system.track}}

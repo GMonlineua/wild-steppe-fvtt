@@ -6,7 +6,6 @@
         <div class="flexcol spaced">
           <input id="name" class="corners" type="text" name="name" value="{{item.name}}" placeholder="{{localize "wildsteppe.name"}}" />
           <div class="flexrow spaced">
-            {{> "systems/wild-steppe/templates/shared/text_field.hbs" field="system.type" value=system.type label="wildsteppe.type"}}
             {{> "systems/wild-steppe/templates/shared/number_field.hbs" field="system.track.max" value=system.track.max label="wildsteppe.track" min=0 max=8}}
           </div>
         </div>

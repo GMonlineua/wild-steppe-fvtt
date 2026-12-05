@@ -102,8 +102,7 @@
       ],
       "track": {
         "max": 8
-      },
-      "type": ""
+      }
     },
     "faction": {
       "templates": [
@@ -128,8 +127,7 @@
       ],
       "track": {
         "max": 5
-      },
-      "type": ""
+      }
     },
     "project": {
       "templates": [
@@ -138,8 +136,7 @@
       ],
       "track": {
         "max": 8
-      },
-      "type": ""
+      }
     }
   }
 }

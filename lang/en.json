@@ -60,8 +60,8 @@
     "newAspectDetails": "<p>Опис Аспекту.</p>",
     "newTemporaryAspectName": "Новий Тимчасовий аспект",
     "newTemporaryAspectDetails": "<p>Опис Тимчасового аспекту.</p>",
-    "newProjectName": "Новий Проект",
-    "newProjectDetails": "<p>Опис Проекту.</p>",
+    "newProjectName": "Новий Проєкт",
+    "newProjectDetails": "<p>Опис Проєкту.</p>",
     "newFactionName": "Фракція",
     "newFactionDetails": "<p>Опис фракції.</p>",
     "newResourceName": "Нове Спорядження",
@@ -133,7 +133,7 @@
       "resource": "Ресурс",
       "temporaryAspect": "Тимчасовий аспект",
       "faction": "Фракція",
-      "project": "Проект"
+      "project": "Проєкт"
     }
   }
 }
