@@ -3,10 +3,10 @@
   "name": "wild-steppe",
   "title": "Дике Поле | Wild Steppe",
   "description": "Імплементація системи для Дикого Поля на основі Wild Sea",
-  "version": "0.6",
+  "version": "0.7",
   "compatibility": {
     "minimum": "13",
-    "verified": "14.370",
+    "verified": "14.371",
     "maximum": "14"
   },
   "authors": [

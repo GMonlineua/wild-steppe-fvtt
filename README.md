@@ -25,7 +25,7 @@
 - Використано шрифт UAFMemoryVFVF від Dmytro Rastvortsev
 - This work is Told by Wild Words (found at http://www.wildwords-srd.com/), The Wild Words Engine is a product of Felix Isaacs, Quillhound Studios, and Mythworks, and licensed for use under the Creative Commons Attribution 4.0 unported license (http://creativecommons.org/licenses/by/4.0/).
 
-[Foundry Shield]: https://img.shields.io/badge/Foundry-14-informational?style=flat-square
+[Foundry Shield]: https://img.shields.io/badge/Foundry-14-orange?style=flat-square
 [Foundry URL]: https://foundryvtt.com
 
 [Version]: https://img.shields.io/badge/Version-0.6-informational?style=flat-square
