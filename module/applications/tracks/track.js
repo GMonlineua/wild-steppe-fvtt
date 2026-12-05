@@ -4,6 +4,7 @@ export default class WildsteppeTrack {
     this.label = data.label
     this.value = data.value
     this.visibility = data.visibility
+    this.cssClass = this.visibility === 'hidden' ? 'hidden-track' : this.visibility
     this.slotGroups = data.groups
       .split(/[,\|]/)
       .map((group) => parseInt(group) || 0)
@@ -16,7 +17,7 @@ export default class WildsteppeTrack {
       if (group === 0) continue
       const groupSlots = []
       for (let i = 0; i < group; i++) {
-        index < this.value ? this.markedSlot() : this.emptySlot(),
+        groupSlots.push(index < this.value ? this.markedSlot() : this.emptySlot())
         index += 1
       }
       slots.push(groupSlots.join(''))
@@ -34,14 +35,5 @@ export default class WildsteppeTrack {
 
   breaker() {
     return `<span class="break"></span>`
-  }
-
-  displayVisibility() {
-    switch (this.visibility) {
-      case 'hidden':
-        return 'hidden-track'
-      default:
-        return this.visibility
-    }
   }
 }
