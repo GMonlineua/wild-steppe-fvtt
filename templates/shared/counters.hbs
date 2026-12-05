@@ -1,5 +1,7 @@
 <div id="counters" class="flex0">
-  <h2 class="corners dark">{{localize "wildsteppe.counters"}}</h2>
+  {{#if heading}}
+    <h2 class="corners dark">{{heading}}</h2>
+  {{/if}}
   <div class="bordered">
     {{#each system.counters as |counter id|}}
       <div class="flexrow list-track">

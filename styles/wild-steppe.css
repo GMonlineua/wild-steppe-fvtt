@@ -70,6 +70,9 @@ input[type='radio']:checked {
   color: #f9f9f9;
   border: none;
 }
+.wildsteppe .bordered:first-child {
+  margin-top: 0;
+}
 .wildsteppe .prosemirror menu button {
   clip-path: none;
   color: #2d2a2b;
@@ -132,30 +135,6 @@ input[type='radio']:checked {
   font-size: 0.8rem;
   color: #2d2a2b;
   --blockquote-border: #858778;
-}
-.wildsteppe ul {
-  list-style: none;
-  margin: 0.5rem 0;
-  padding: 0;
-  font-size: 0.8rem;
-}
-.wildsteppe ul li {
-  padding: 0 0 0.25rem 1.5rem;
-  position: relative;
-}
-.wildsteppe ul li p {
-  margin: 0 !important;
-}
-.wildsteppe ul li::before {
-  content: '';
-  background: url(../assets/leaf-bullet.webp) center center no-repeat;
-  background-size: contain;
-  width: 1rem;
-  height: 1rem;
-  display: inline-block;
-  position: absolute;
-  top: -1px;
-  left: 0.25rem;
 }
 .wildsteppe #context-menu {
   font-family: 'UAF Memory', sans-serif;
@@ -484,9 +463,6 @@ input[type='radio']:checked {
   clip-path: none;
   background: none;
 }
-.wildsteppe .prosemirror menu .pm-dropdown > ul li::before {
-  background: none !important;
-}
 .wildsteppe .slim-list {
   display: flex;
   flex-direction: column;
@@ -505,11 +481,8 @@ input[type='radio']:checked {
   color: #626256;
   flex-basis: 100%;
 }
-.wildsteppe .drag-preview {
-  outline: 1px solid white;
-}
-.wildsteppe .drag-gap {
-  visibility: hidden;
+.wildsteppe .dragging {
+  opacity: 0.4;
 }
 .wildsteppe ul.track {
   display: flex;
@@ -538,9 +511,6 @@ input[type='radio']:checked {
 }
 .wildsteppe ul.track li.checked {
   background: linear-gradient(to top left, transparent 0%, transparent calc(50% - 2px), #2d2a2b 50%, transparent calc(50% + 2px), transparent 100%);
-}
-.wildsteppe ul.track li.burned {
-  background: linear-gradient(to top left, transparent 0%, transparent calc(50% - 2px), #2d2a2b 50%, transparent calc(50% + 2px), transparent 100%), linear-gradient(to top right, transparent 0%, transparent calc(50% - 2px), #2d2a2b 50%, transparent calc(50% + 2px), transparent 100%);
 }
 .wildsteppe .mire {
   border-radius: 0 2rem 2rem 0;
@@ -646,11 +616,8 @@ input[type='radio']:checked {
   gap: 0.5rem;
   max-width: 800px;
 }
-.track-panel .track-list .drag-preview {
-  outline: 1px solid white;
-}
-.track-panel .track-list .drag-gap {
-  visibility: hidden;
+.track-panel .track-list .dragging {
+  opacity: 0.4;
 }
 .track-panel .track-list .track {
   padding: 0.5rem;
@@ -673,21 +640,6 @@ input[type='radio']:checked {
 .track-panel .track-list .track.secret {
   background: #e2e2df;
 }
-.track-panel .track-list .track.secret .label {
-  position: relative;
-  padding-left: 1.3rem;
-}
-.track-panel .track-list .track.secret .label::before {
-  content: '';
-  background: url('../assets/firefly.webp') center center no-repeat;
-  background-size: contain;
-  width: 1.3rem;
-  height: 1rem;
-  display: inline-block;
-  position: absolute;
-  left: 0;
-  top: 0;
-}
 .track-panel .track-list .track .slots {
   cursor: pointer;
   display: flex;
@@ -706,9 +658,6 @@ input[type='radio']:checked {
 }
 .track-panel .track-list .track .slots .slot.marked {
   background: linear-gradient(to top left, #f9f9f9 0%, #f9f9f9 calc(50% - 1px), #2d2a2b calc(50% - 1px), #2d2a2b calc(50% + 1px), #f9f9f9 calc(50% + 1px), #f9f9f9 100%);
-}
-.track-panel .track-list .track .slots .slot.burned {
-  background: linear-gradient(to top right, transparent 0%, transparent calc(50% - 1px), #2d2a2b calc(50% - 1px), #2d2a2b calc(50% + 1px), transparent calc(50% + 1px), transparent 100%), linear-gradient(to top left, #f9f9f9 0%, #f9f9f9 calc(50% - 1px), #2d2a2b calc(50% - 1px), #2d2a2b calc(50% + 1px), #f9f9f9 calc(50% + 1px), #f9f9f9 100%);
 }
 .track-panel .track-list .track .slots .break {
   height: 1rem;
