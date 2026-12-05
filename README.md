@@ -28,8 +28,8 @@
 [Foundry Shield]: https://img.shields.io/badge/Foundry-14-orange?style=flat-square
 [Foundry URL]: https://foundryvtt.com
 
-[Version]: https://img.shields.io/badge/Version-0.6-informational?style=flat-square
-[Version URL]: https://github.com/GMonlineua/wild-steppe-fvtt/releases/tag/v0.6
+[Version]: https://img.shields.io/badge/Version-0.7-informational?style=flat-square
+[Version URL]: https://github.com/GMonlineua/wild-steppe-fvtt/releases/tag/v0.7
 
 [GNU License]: https://img.shields.io/badge/License-GNU-green?style=flat-square
 [GNU URL]: https://github.com/GMonlineua/wild-steppe-fvtt/blob/main/LICENSE
