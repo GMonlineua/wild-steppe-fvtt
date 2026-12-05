@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'UAF Memory';
-  src: url(./fonts/UAFMemoryVFVF.woff2) format('woff2');
+  src: url(../fonts/UAFMemoryVFVF.woff2) format('woff2');
   font-weight: 70 900;
 }
 input[type='checkbox']:checked,

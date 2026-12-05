@@ -21,7 +21,7 @@
     "module/wild-steppe.mjs"
   ],
   "styles": [
-    "styles/wild-steppe.css"
+    "css/wild-steppe.css"
   ],
   "languages": [
     {
